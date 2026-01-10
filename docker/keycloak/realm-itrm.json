@@ -1,0 +1,41 @@
+{
+  "realm": "itrm",
+  "enabled": true,
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "clients": [
+    {
+      "clientId": "itrm-web",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "itrm-web-secret",
+      "redirectUris": [
+        "http://localhost:3000/*"
+      ],
+      "webOrigins": [
+        "http://localhost:3000"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocol": "openid-connect"
+    }
+  ],
+  "users": [
+    {
+      "username": "risk.user",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "risk.user@example.com",
+      "firstName": "Risk",
+      "lastName": "User",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "risk.user",
+          "temporary": false
+        }
+      ]
+    }
+  ]
+}
