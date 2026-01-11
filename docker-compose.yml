@@ -55,9 +55,10 @@ services:
       dockerfile: Dockerfile
     environment:
       NEXT_PUBLIC_API_BASE_URL: http://localhost:8080
+      API_INTERNAL_BASE_URL: http://api:8080
       NEXTAUTH_URL: http://localhost:3000
       NEXTAUTH_SECRET: dev-secret-change-me
-      KEYCLOAK_ISSUER: http://localhost:8090/realms/itrm
+      KEYCLOAK_ISSUER: http://localhost:8080/realms/itrm
       KEYCLOAK_CLIENT_ID: itrm-web
       KEYCLOAK_CLIENT_SECRET: itrm-web-secret
     ports:
